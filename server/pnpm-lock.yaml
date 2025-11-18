@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@apps-sdk-template/types':
+        specifier: workspace:*
+        version: link:../packages/types
       '@modelcontextprotocol/sdk':
         specifier: ^1.20.0
         version: 1.20.1
